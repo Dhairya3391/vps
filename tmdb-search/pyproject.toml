@@ -1,0 +1,20 @@
+[project]
+name = "tmdb-search"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.140.0",
+    "meilisearch>=0.43.0",
+    "rapidfuzz>=3.14.5",
+    "uvicorn>=0.51.0",
+    "requests>=2.34.2",
+    "pydantic>=2.13.4",
+    "httpx>=0.28.1",
+    "orjson>=3.13.0",
+    "uvloop>=0.23.0",
+    "httptools>=0.8.0",
+    "tqdm>=4.70.1",
+]
+
+[tool.uv]
+dev-dependencies = []
